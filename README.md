@@ -1,49 +1,15 @@
-# Assignment 04: Links Website
+# My Website
 
-A three-page website (Home, About, Contact) built for the Saylani IT Training LMS (Modern Web Application Development). It demonstrates every common type of HTML link: internal page links, an external link opening in a new tab, a `mailto:` email link, a `tel:` phone link, and in-page anchor links — all connected by a shared navigation menu.
+A simple three-page website — Home, About, and Contact — made with HTML, CSS, and JavaScript.
 
-## Features
+All three pages share the same navigation menu. The site includes links to my other pages, a link to Google that opens in a new tab, email and phone links, and links that jump to a section on the same page. The contact page also has a small form with validation.
 
-- `index.html`, `about.html`, and `contact.html` connected by a nav menu on every page
-- Home page with heading, paragraph, and links to About and Contact
-- About and Contact pages with heading, paragraph, and a link back Home
-- External [Google](https://www.google.com) link opening in a new tab (`target="_blank"`, `rel="noopener noreferrer"`)
-- `mailto:` link to hassaan2980@gmail.com and a `tel:` phone link
-- In-page anchor links (`href="#explore"`, `href="#my-skills"`, `href="#contact-details"`) with smooth scrolling
-- JavaScript: active nav highlighting, smooth scroll, automatic footer year
-- Contact page extras: copy-email button and a form with JS validation + success message (no backend)
-- Fully responsive, sticky header, professional modern UI
+## Run it
 
-## Tech Stack
+Open `index.html` in your browser.
 
-- HTML5
-- CSS3 (`style.css`)
-- Vanilla JavaScript (`script.js`)
-- No build step — static site, ready for Vercel (root serves `index.html`)
+## Built with
 
-## How to Run
+HTML, CSS, JavaScript
 
-Open `index.html` directly in a browser, or serve the folder:
-
-```bash
-npx serve .
-# or
-python3 -m http.server 8000
-```
-
-## Assignment Requirements Checklist
-
-- [x] Three pages: `index.html`, `about.html`, `contact.html`, connected by a nav menu on all pages
-- [x] Home: heading, paragraph, links to About and Contact
-- [x] About & Contact: heading, paragraph, link back Home
-- [x] External Google link opening in a new tab with `rel="noopener noreferrer"`
-- [x] `mailto:` link to hassaan2980@gmail.com
-- [x] `tel:` phone link
-- [x] In-page anchor link with matching `id` and `href="#..."`
-- [x] All links working; responsive UI with interactive JS features
-
-## Author
-
-**Hassaan Mahmood** — Karachi, Pakistan
-SMIT (Saylani Mass IT Training), Modern Web Application Development, Batch 23
-GitHub: [Hassaan-Mahmood](https://github.com/Hassaan-Mahmood) · LinkedIn: [hassaan-mahmood007](https://www.linkedin.com/in/hassaan-mahmood007/)
+— Hassaan Mahmood, Karachi
